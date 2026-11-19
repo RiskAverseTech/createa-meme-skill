@@ -18,7 +18,7 @@ turns an idea into a finished image using the Create a Meme MCP tools.
 
 This skill drives the **`@createa/meme-mcp`** server. If the `createa_meme_*`
 tools aren't available, the server isn't connected — point the user to
-`references/setup.md` (one `npx` line + a free API key) and stop.
+`references/setup.md` (a free API key; the plugin bundles the server) and stop.
 
 ## The tools (pick by where the humor lives)
 

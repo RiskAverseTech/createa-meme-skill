@@ -42,24 +42,9 @@ and asks for your API key when you enable it (see Quick start). If you already a
 the server manually, remove that entry after installing the plugin so the tools
 don't appear twice.
 
-For everyone else: grab a free API key at [dashboard.createa.meme](https://dashboard.createa.meme)
-(20 free credits/month), then add the server. For **Claude Code**, in
-`~/.claude.json`:
-
-```jsonc
-{
-  "mcpServers": {
-    "createa": {
-      "command": "npx",
-      "args": ["-y", "@createa/meme-mcp@0.5.3"],
-      "env": { "CAM_API_KEY": "cam_live_xxxxxxxxxxxxxxxxxxxx" }
-    }
-  }
-}
-```
-
-Cursor, Cline, and Continue use the same config shape — full details in
-[`skills/create-a-meme/references/setup.md`](skills/create-a-meme/references/setup.md).
+For everyone else (Cursor, Cline, Continue, Claude Desktop): grab a free API key at
+[dashboard.createa.meme](https://dashboard.createa.meme) (20 free credits/month), then follow
+the setup guide at [docs.createa.meme/docs/mcp](https://docs.createa.meme/docs/mcp).
 
 ### 2. Add the skill guidance
 
